@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Priscila Lima | Direito Previdenciário em Vitória da Conquista</title>
+<meta name="description" content="Advocacia Previdenciária em Vitória da Conquista/BA. Benefícios do INSS e aposentadorias, com atenção especial aos benefícios rurais e ao salário-maternidade.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FBF7F0; --creme2:#F4EAD9; --champanhe:#EFE3D0; --dourado:#B9975B; --dourado-esc:#9A7B45;
+  --marinho:#26344D; --texto:#3A4356; --suave:#6E7686;
+  --verde:#1FA855; --verde-esc:#178A44; --branco:#FFFFFF;
+  --raio:18px; --sombra:0 18px 45px rgba(38,52,77,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--texto);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--marinho);line-height:1.18;font-weight:600}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding-left:22px;padding-right:22px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12.5px;font-weight:800;color:var(--dourado-esc)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--verde);color:#fff;font-weight:800;
+  padding:15px 26px;border-radius:999px;font-size:16px;box-shadow:0 10px 26px rgba(31,168,85,.32);
+  transition:transform .18s ease,background .18s ease;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--verde-esc);transform:translateY(-2px)}
+.btn-claro{background:var(--branco);color:var(--marinho);box-shadow:0 10px 26px rgba(38,52,77,.14)}
+.btn-claro:hover{background:var(--champanhe)}
+.btn svg{width:20px;height:20px;flex:none}
+
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid #EEE0CB}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand .mono{width:46px;height:46px;flex:none;border-radius:13px;background:var(--marinho);color:var(--champanhe);
+  display:grid;place-items:center;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:18px}
+.brand b{font-family:'Fraunces',Georgia,serif;font-size:19px;color:var(--marinho);display:block;line-height:1.15;white-space:normal}
+.brand small{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dourado-esc);font-weight:800}
+nav{display:flex;gap:26px;font-weight:700;font-size:15px}
+nav a:hover{color:var(--dourado-esc)}
+.hd .btn{padding:11px 20px;font-size:15px}
+.menu-btn{display:none;background:var(--marinho);color:#fff;border:0;border-radius:999px;
+  padding:10px 18px;font-weight:800;font-family:inherit;font-size:15px;cursor:pointer;flex:none}
+
+.hero{padding:64px 0 70px;background:linear-gradient(160deg,var(--creme) 55%,var(--champanhe) 130%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,56px);margin:16px 0 18px}
+.hero h1 em{color:var(--dourado-esc)}
+.hero p.lead{font-size:19px;color:var(--suave);max-width:540px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 26px}
+.hero-provas{display:flex;gap:10px;flex-wrap:wrap}
+.hero-provas span{background:var(--branco);border:1px solid #EEE0CB;border-radius:999px;
+  padding:8px 16px;font-size:14px;font-weight:700;color:var(--marinho)}
+.hero-foto{position:relative}
+.hero-foto .arco{border-radius:999px 999px 22px 22px;overflow:hidden;box-shadow:var(--sombra);
+  border:6px solid var(--branco)}
+.hero-foto .arco img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.hero-foto::after{content:"";position:absolute;inset:18px -14px -14px 18px;border:2px solid var(--dourado);
+  border-radius:999px 999px 22px 22px;z-index:-1}
+
+.faixa{background:var(--marinho);color:var(--champanhe);padding:44px 0;text-align:center}
+.faixa p{font-family:'Fraunces',Georgia,serif;font-size:clamp(22px,3vw,30px);font-style:italic;max-width:820px;margin:0 auto}
+.faixa small{display:block;margin-top:12px;font-family:'Manrope',sans-serif;font-style:normal;
+  letter-spacing:.2em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--dourado)}
+
+section{padding:78px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.6vw,42px);margin:12px 0 14px}
+.sec-head p{color:var(--suave);font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--branco);border:1px solid #F0E4D2;border-radius:var(--raio);padding:30px 28px;box-shadow:0 8px 28px rgba(38,52,77,.06)}
+.card .num{font-family:'Fraunces',Georgia,serif;font-size:15px;font-weight:700;color:var(--dourado-esc);letter-spacing:.14em}
+.card h3{font-size:21px;margin:10px 0 10px}
+.card p{color:var(--suave);font-size:16px}
+
+.areas{background:var(--creme2)}
+.area-linha{display:grid;grid-template-columns:70px 1fr 1.2fr;gap:20px;align-items:baseline;
+  padding:24px 6px;border-bottom:1px solid #E5D5B8}
+.area-linha:first-of-type{border-top:1px solid #E5D5B8}
+.area-linha .n{font-family:'Fraunces',Georgia,serif;font-weight:700;color:var(--dourado-esc);font-size:18px}
+.area-linha h3{font-size:23px}
+.area-linha p{color:var(--suave)}
+.areas-cta{margin-top:38px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.areas-cta p{font-weight:700;color:var(--marinho)}
+
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.passo{background:var(--branco);border:1px solid #F0E4D2;border-radius:var(--raio);padding:28px;position:relative}
+.passo .bola{width:44px;height:44px;border-radius:50%;background:var(--champanhe);color:var(--marinho);
+  display:grid;place-items:center;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:19px;margin-bottom:16px}
+.passo h3{font-size:20px;margin-bottom:8px}
+.passo p{color:var(--suave);font-size:16px}
+
+.sobre{background:linear-gradient(200deg,var(--creme) 40%,var(--champanhe) 140%)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.sobre-foto .arco{border-radius:999px 999px 22px 22px;overflow:hidden;box-shadow:var(--sombra);border:6px solid var(--branco)}
+.sobre-foto img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.sobre h2{font-size:clamp(30px,3.6vw,42px);margin:12px 0 16px}
+.sobre p{color:var(--suave);margin-bottom:16px;font-size:17.5px}
+.checks{list-style:none;margin:22px 0 30px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--marinho)}
+.checks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--marinho);
+  color:var(--champanhe);display:grid;place-items:center;font-size:14px;font-weight:800;margin-top:1px}
+
+.cta-final{background:var(--marinho);border-radius:28px;padding:56px 48px;text-align:center;color:#E4E9F2}
+.cta-final h2{color:#fff;font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
+.cta-final p{max-width:640px;margin:0 auto 30px;color:#BFC9D8;font-size:18px}
+
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.info-lista{display:grid;gap:18px;margin-top:28px}
+.info-item{background:var(--branco);border:1px solid #F0E4D2;border-radius:var(--raio);padding:20px 24px}
+.info-item small{display:block;letter-spacing:.18em;text-transform:uppercase;font-size:11.5px;font-weight:800;color:var(--dourado-esc);margin-bottom:4px}
+.info-item b{color:var(--marinho);font-size:17.5px}
+form{background:var(--branco);border:1px solid #F0E4D2;border-radius:24px;padding:34px;box-shadow:var(--sombra)}
+form h3{font-size:24px;margin-bottom:6px}
+form p{color:var(--suave);font-size:15.5px;margin-bottom:22px}
+label{display:block;font-weight:800;font-size:14px;color:var(--marinho);margin:16px 0 7px}
+input,select,textarea{width:100%;border:1.5px solid #E4D6BC;border-radius:12px;padding:13px 15px;
+  font-family:inherit;font-size:16px;background:var(--creme);color:var(--texto)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);border-color:var(--dourado)}
+textarea{resize:vertical;min-height:110px}
+form .btn{width:100%;justify-content:center;margin-top:24px}
+
+footer{background:var(--marinho);color:#BFC9D8;padding:44px 0 34px;font-size:15px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer b{color:#fff;font-family:'Fraunces',Georgia,serif;font-size:18px}
+footer .assinatura{font-size:13.5px;color:#8E9BB0}
+
+.wa-flutuante{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;
+  background:var(--verde);display:grid;place-items:center;box-shadow:0 12px 30px rgba(31,168,85,.45)}
+.wa-flutuante svg{width:30px;height:30px;fill:#fff}
+
+@media(max-width:900px){
+  nav{display:none}
+  .menu-btn{display:block}
+  .hd .btn{display:none}
+  nav.aberto{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--creme);
+    flex-direction:column;padding:18px 22px;gap:16px;border-bottom:1px solid #EEE0CB}
+  header{position:sticky}
+  .hero{padding:42px 0 54px}
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:38px}
+  .cards,.passos{grid-template-columns:1fr}
+  .area-linha{grid-template-columns:48px 1fr}
+  .area-linha p{grid-column:2}
+  section{padding:56px 0}
+  .cta-final{padding:42px 26px}
+  form{padding:26px 22px}
+  .brand b{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio">
+      <span class="mono">PL</span>
+      <span><b>Dra. Priscila Lima</b><small>Direito Previdenciário</small></span>
+    </a>
+    <nav id="nav">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5577988440764?text=Ol%C3%A1%2C%20Dra.%20Priscila.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20o%20meu%20benef%C3%ADcio." target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.6L4 29l7.6-2c1.4.7 2.9 1 4.4 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.6-2.2 1.6-.6.1-1.3.3-4.3-.9-3.6-1.4-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.8-.1l2.7 1.3c.3.1.5.2.6.4 0 .1 0 .9-.3 1.7z"/></svg>
+      Falar no WhatsApp
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Benefícios do INSS · Vitória da Conquista/BA</span>
+        <h1>Seu direito merece ser conhecido. <em>E defendido.</em></h1>
+        <p class="lead">Advocacia previdenciária com conhecimento, atendimento humanizado e compromisso com os direitos de cada pessoa. Benefícios do INSS e aposentadorias, com um olhar especial para quem trabalhou no campo.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="https://wa.me/5577988440764?text=Ol%C3%A1%2C%20Dra.%20Priscila.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20o%20meu%20benef%C3%ADcio." target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.6L4 29l7.6-2c1.4.7 2.9 1 4.4 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.6-2.2 1.6-.6.1-1.3.3-4.3-.9-3.6-1.4-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.8-.1l2.7 1.3c.3.1.5.2.6.4 0 .1 0 .9-.3 1.7z"/></svg>
+            Conversar no WhatsApp
+          </a>
+          <a class="btn btn-claro" href="#como-funciona">Ver como funciona</a>
+        </div>
+        <div class="hero-provas">
+          <span>Benefícios do INSS</span>
+          <span>Aposentadorias</span>
+          <span>Vitória da Conquista/BA</span>
+        </div>
+      </div>
+      <div class="hero-foto">
+        <div class="arco"><img src="foto-priscila.svg" alt="Dra. Priscila Lima Silva, advogada previdenciária em Vitória da Conquista"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="faixa">
+    <div class="wrap">
+      <p>“Soluções jurídicas com seriedade e compromisso.”</p>
+      <small>Dra. Priscila Lima Silva</small>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Você se reconhece aqui?</span>
+        <h2>Histórias que o INSS nem sempre enxerga</h2>
+        <p>Muita gente trabalhou a vida inteira e, na hora de pedir o benefício, descobre que o tempo não aparece no sistema. Isso não significa que o seu direito não exista. Significa que ele precisa ser comprovado do jeito certo.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Você trabalhou a vida inteira na roça</h3>
+          <p>Sem carteira assinada, o tempo de trabalho rural pode não aparecer no INSS. Mas esse tempo pode ser comprovado, e a sua aposentadoria pode sair do papel.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Está desempregada ou trabalha por conta própria</h3>
+          <p>Manicures, diaristas, vendedoras, costureiras e outras trabalhadoras autônomas também podem ter direito ao salário-maternidade. Não descarte o seu direito.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Nunca trabalhou de carteira assinada</h3>
+          <p>A ausência de registro em carteira não impede, por si só, o acesso ao salário-maternidade e a outros benefícios. É necessário analisar a sua situação e os requisitos legais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Áreas de atuação</span>
+        <h2>Em que posso ajudar você</h2>
+        <p>Atuação dedicada aos benefícios do INSS e às aposentadorias, com atenção especial aos benefícios rurais.</p>
+      </div>
+      <div class="area-linha"><span class="n">01</span><h3>Salário-maternidade</h3><p>Para quem trabalha por conta própria, está desempregada ou nunca teve carteira assinada. Não deixe de verificar se você pode receber.</p></div>
+      <div class="area-linha"><span class="n">02</span><h3>Aposentadoria rural</h3><p>Comprovação do trabalho no campo com documentos da época, para o seu tempo de roça contar na hora de se aposentar.</p></div>
+      <div class="area-linha"><span class="n">03</span><h3>Aposentadorias</h3><p>Análise do seu tempo de contribuição e dos documentos que podem fazer a diferença no valor e na concessão do benefício.</p></div>
+      <div class="area-linha"><span class="n">04</span><h3>Benefícios do INSS</h3><p>Orientação e acompanhamento do pedido do seu benefício, do requerimento à resposta do INSS.</p></div>
+      <div class="area-linha"><span class="n">05</span><h3>Período de graça</h3><p>Mesmo sem estar trabalhando atualmente, você pode continuar protegida pelo INSS durante determinado período. Entenda se esse é o seu caso.</p></div>
+      <div class="area-linha"><span class="n">06</span><h3>Consultoria previdenciária</h3><p>Advocacia e consultoria jurídica para você entender, com linguagem clara, quais são os seus direitos e o melhor caminho.</p></div>
+      <div class="areas-cta">
+        <p>Não sabe se você tem direito a algum benefício?</p>
+        <a class="btn" href="https://wa.me/5577988440764?text=Ol%C3%A1%2C%20Dra.%20Priscila.%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20se%20tenho%20direito%20a%20algum%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Do primeiro contato ao seu benefício</h2>
+        <p>Um caminho simples e organizado, para você saber exatamente onde está em cada etapa.</p>
+      </div>
+      <div class="passos">
+        <div class="passo"><span class="bola">1</span><h3>Você chama no WhatsApp</h3><p>Conte a sua história com as suas palavras. A primeira conversa é para entender o seu caso, sem compromisso.</p></div>
+        <div class="passo"><span class="bola">2</span><h3>Análise da sua situação</h3><p>Seus documentos e o seu histórico são analisados com calma, para verificar a que benefício você pode ter direito.</p></div>
+        <div class="passo"><span class="bola">3</span><h3>Documentos organizados</h3><p>Você recebe a orientação sobre quais documentos guardar e reunir. O documento que parece antigo hoje pode ser a prova de amanhã.</p></div>
+        <div class="passo"><span class="bola">4</span><h3>Pedido bem feito</h3><p>Com tudo organizado, o requerimento é preparado com seriedade, para o INSS enxergar o seu direito.</p></div>
+        <div class="passo"><span class="bola">5</span><h3>Acompanhamento de perto</h3><p>Você acompanha o andamento do seu caso e recebe retorno em linguagem clara, sem juridiquês.</p></div>
+        <div class="passo"><span class="bola">6</span><h3>Compromisso com o seu direito</h3><p>Conhecimento, atendimento humanizado e compromisso com os direitos de cada pessoa, do início ao fim.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-foto">
+        <div class="arco"><img src="foto-priscila.svg" alt="Dra. Priscila Lima Silva, advogada previdenciária"></div>
+      </div>
+      <div>
+        <span class="eyebrow">Sobre</span>
+        <h2>Olá, sou a Dra. Priscila Lima Silva</h2>
+        <p>Advogada previdenciária em Vitória da Conquista, com atuação em benefícios do INSS e aposentadorias. Bacharel em Direito pela Faculdade Santo Agostinho e pós-graduada em Direito Constitucional, em aperfeiçoamento prático em Direito.</p>
+        <p>Os benefícios rurais têm um lugar especial na minha advocacia. Sou filha e neta de trabalhadores rurais e carrego comigo as raízes do campo. Essa história me faz olhar com carinho para os trabalhadores rurais e para a importância dos seus direitos.</p>
+        <ul class="checks">
+          <li>Benefícios do INSS e aposentadorias</li>
+          <li>Atenção especial aos benefícios rurais</li>
+          <li>Atendimento humanizado, em linguagem clara</li>
+          <li>Vitória da Conquista/BA</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5577988440764?text=Ol%C3%A1%2C%20Dra.%20Priscila.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20o%20meu%20benef%C3%ADcio." target="_blank" rel="noopener">Falar com a Dra. Priscila</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-final">
+        <h2>Não jogue fora a sua história profissional</h2>
+        <p>Guarde a sua Carteira de Trabalho física e os seus documentos antigos. Eles podem fazer a diferença na hora da aposentadoria. E se você não sabe por onde começar, comece com uma conversa.</p>
+        <a class="btn" href="https://wa.me/5577988440764?text=Ol%C3%A1%2C%20Dra.%20Priscila.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20come%C3%A7ar%20uma%20conversa%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Começar a conversa</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" style="padding-top:0">
+    <div class="wrap contato-grid">
+      <div>
+        <span class="eyebrow">Contato</span>
+        <h2 style="font-size:clamp(30px,3.6vw,42px);margin:12px 0 14px">Fale comigo</h2>
+        <p style="color:var(--suave);font-size:18px">Chame no WhatsApp ou preencha o formulário ao lado. A sua mensagem chega organizada e eu respondo pessoalmente.</p>
+        <div class="info-lista">
+          <div class="info-item"><small>WhatsApp</small><b>(77) 98844-0764</b></div>
+          <div class="info-item"><small>Instagram</small><b>@adv.priscilalima</b></div>
+          <div class="info-item"><small>Cidade</small><b>Vitória da Conquista/BA</b></div>
+          <div class="info-item"><small>Atuação</small><b>Benefícios do INSS e aposentadorias</b></div>
+        </div>
+      </div>
+      <form id="formContato">
+        <h3>Enviar mensagem</h3>
+        <p>Preencha e toque no botão. Você será levado ao WhatsApp com a mensagem pronta.</p>
+        <label for="nome">Seu nome</label>
+        <input id="nome" type="text" placeholder="Como posso chamar você?" autocomplete="name">
+        <label for="assunto">Assunto</label>
+        <select id="assunto">
+          <option>Salário-maternidade</option>
+          <option>Aposentadoria rural</option>
+          <option>Aposentadoria</option>
+          <option>Benefício do INSS</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="mensagem">Sua mensagem</label>
+        <textarea id="mensagem" placeholder="Conte um pouco da sua história, se quiser."></textarea>
+        <button class="btn" type="submit">
+          <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.6L4 29l7.6-2c1.4.7 2.9 1 4.4 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.6-2.2 1.6-.6.1-1.3.3-4.3-.9-3.6-1.4-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.8-.1l2.7 1.3c.3.1.5.2.6.4 0 .1 0 .9-.3 1.7z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b>Dra. Priscila Lima Silva</b><br>
+      Advocacia e Consultoria Jurídica · Benefícios do INSS e aposentadorias
+    </div>
+    <div>
+      WhatsApp <a href="https://wa.me/5577988440764" target="_blank" rel="noopener">(77) 98844-0764</a> · @adv.priscilalima<br>
+      Vitória da Conquista/BA
+    </div>
+    <div class="assinatura">Desenvolvido por Lume Sites</div>
+  </div>
+</footer>
+
+<a class="wa-flutuante" href="https://wa.me/5577988440764?text=Ol%C3%A1%2C%20Dra.%20Priscila.%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20falar%20sobre%20o%20meu%20benef%C3%ADcio." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.6L4 29l7.6-2c1.4.7 2.9 1 4.4 1 6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.6-2.2 1.6-.6.1-1.3.3-4.3-.9-3.6-1.4-5.9-5.1-6.1-5.3-.2-.2-1.4-1.9-1.4-3.7s.9-2.6 1.2-3c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.8-.1l2.7 1.3c.3.1.5.2.6.4 0 .1 0 .9-.3 1.7z"/></svg>
+</a>
+
+<script>
+var menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',function(){nav.classList.toggle('aberto')});
+nav.addEventListener('click',function(){nav.classList.remove('aberto')});
+document.getElementById('formContato').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var assunto=document.getElementById('assunto').value;
+  var mensagem=document.getElementById('mensagem').value.trim();
+  var texto='Olá, Dra. Priscila. Vim pelo seu site.';
+  if(nome) texto+=' Meu nome é '+nome+'.';
+  texto+=' Assunto: '+assunto+'.';
+  if(mensagem) texto+=' '+mensagem;
+  window.open('https://wa.me/5577988440764?text='+encodeURIComponent(texto),'_blank');
+});
+</script>
+</body>
+</html>
